@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: aquamarine;
+    text-align: center;
+    padding: 30px;
+    font-size: 20px;
+}
+
+li{
+    color: aquamarine;
+}
+
+a{
+    color: white;
+    font-size: 10px;
+}
+
+#presentation{
+    background-image: url(./images/married.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    color: white;
+    padding: 120px;
+    text-align: center;
+}
+
+#services{
+    width: 100%;
+    padding-top: 50px;
+    padding-bottom: 80px;
+}
+
+.service-card{
+    max-width: 50%;
+    background-color: white;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+}
+
+.service-card img{
+    max-width: 100%;
+}
+
+#services{
+    background-color: blanchedalmond;
+}
+
+.service-content h3{
+    font-size: 25px;
+    padding-top: 30px;
+    padding-bottom: 20px;
+    padding-left: 5px;
+}
+
+.service-content p{
+    padding-left: 5px;
+    padding-bottom: 20px;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+#presentation p{
+    text-align: center;
+}
+
+#contact{
+    background-color: rgb(20, 20, 77);
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+#contact p{
+    color: white;
+}
